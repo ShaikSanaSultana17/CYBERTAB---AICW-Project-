@@ -1,2 +1,2 @@
 # CYBERTAB---AICW-Project-
-CyberTab is an AI app for helping Indian Citizens from online scams and frauds. 
+An AI-powered web-based scam detection and victim support system for India's digital citizens.
